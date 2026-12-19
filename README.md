@@ -1,126 +1,37 @@
-# 🟩 Miguel | Portfólio de Desenvolvedor | Node.js | React | APIs | RPA | Python
+# Miguel Marcelino | Desenvolvedor de Automação (RPA) Sênior
 
+Python · Power Automate (Desktop e Cloud) · APIs REST/SOAP · Oracle · Node.js
 
-Bem-vindo ao meu portfólio profissional! Aqui você encontra os principais projetos que desenvolvi em:
+Mais de 5 anos entregando automações corporativas em produção, com regras de negócio reais, logs confiáveis, relatórios por e-mail, documentação (PDD) e monitoramento.
 
-- RPA corporativo  
-- Python para automações complexas  
-- Web Scraping & Crawlers profissionais  
-- Integrações com APIs  
-- Automação de RH  
-- Automação bancária  
-- Mapeamento de processos AS-IS / TO-BE  
-- Governança e documentação PDD  
+## Resultados (ambiente corporativo, 2026)
 
-Meu foco é entregar automações robustas, eficientes e escaláveis, sempre aplicando regras de negócio reais, boas práticas de engenharia, logs confiáveis e visão de ponta a ponta do processo.
+- **17 robôs RPA em produção** na área de Relações Trabalhistas e áreas de apoio
+- **~557 h/mês liberadas (~6.700 h/ano)**, estimativa com base nos tempos manuais informados pela área
+- **~98% de redução** média no tempo dos processos automatizados
+- Execuções diárias, semanais e mensais, com log em Oracle e painel de monitoramento (Qlik)
 
----
+## Portfólio
 
-# 📂 **Sumário do Portfólio**
+| Pasta | O que mostra |
+|---|---|
+| [RPA-Corporativo-RT](./RPA-Corporativo-RT) | Robôs em produção: Rescisão, Admissão, Férias, Espelhos de Ponto, conciliação bancária e mais |
+| [PowerAutomate-Robots](./PowerAutomate-Robots) | Fluxos Power Automate Desktop e Cloud |
+| [Python-Scraping](./Python-Scraping) | Web scraping e crawlers (sessões, tokens, cookies, boletos em PDF/base64) |
+| [Reset-Senha-Bancos](./Reset-Senha-Bancos) | Reset e desbloqueio de credenciais (DIGIO e BMG) |
+| [Calculos-e-Pagamentos-RH](./Calculos-e-Pagamentos-RH) | Pagamentos quinzenais, férias, rescisões |
+| [Mapeamento-de-Processos](./Mapeamento-de-Processos) | AS-IS / TO-BE, gargalos, PDD |
+| [Node-Express-API](./Node-Express-API) | API REST em Node.js + Express |
 
-## 🔍 **1. Projetos Python – Scraping & Crawler profissional**
-Automação de consultas em prefeituras, portais de trânsito e sistemas com cookies dinâmicos, tokens, sessões e geração de boletos.
+## Tecnologias
 
-👉 **Acessar:**## 📁 Portfólio de Projetos
+- **Linguagens e automação:** Python (Requests, Selenium, Playwright, BeautifulSoup), Power Automate Desktop e Cloud
+- **Integrações:** APIs REST/SOAP/JSON, Senior HCM, Microsoft Graph, SharePoint, Teams, ERP
+- **Dados:** Oracle (python-oracledb), SQL, Qlik
+- **Infra:** AWS (ECS), Git, GitHub, VMs Windows com execução agendada
+- **Processos:** mapeamento AS-IS/TO-BE, PDD, BPMN, Lean Six Sigma
 
-### 🔹 1. Projetos de Raspagem em Python  
-[Acessar Pasta — Raspagem de Python](https://github.com/Miguel322024/miguel-portfolio-/tree/8fb2cf955c5ed995289fe622df8d60f24c30ae12/Python-Scraping)
+## Contato
 
-
----
-
-## ⚙️ **2. Robôs Power Automate (Desktop + Cloud)**
-Rotinas de RH, pagamentos, extrações, validações e integrações em portais internos.
-
-👉 **Acessar:**[Acessar Pasta — PowerAutomate-Robôs](https://github.com/Miguel322024/miguel-portfolio-/tree/44f1e5d72a6fe309c3f1351b2c7a4eab488e5d2f/PowerAutomate-Robots)
-
----
-
-## 🔐 **3. Reset de Senha – Bancos (DIGIO e BMG)**
-Automação completa para reset e desbloqueio de credenciais corporativas.
-
-👉 **Acessar:** [Acessar Pasta — Reset-Senha-Bancos](https://github.com/Miguel322024/miguel-portfolio-/tree/bd19222f1ff28a0ce98bbaf1ec568cc020cb6497/Reset-Senha-Bancos)
-
----
-
-## 🧮 **4. Cálculos Automáticos – RH**
-Automação de pagamentos quinzenais, férias, rescisões e cálculos com regras específicas.
-
-👉 **Acessar:** [Acessar Pasta — Cálculos e Pagamentos RH](https://github.com/Miguel322024/miguel-portfolio-/tree/bd19222f1ff28a0ce98bbaf1ec568cc020cb6497/Calculos-e-Pagamentos-RH)
-
----
-
-## 🗺 **5. Mapeamento e Otimização de Processos**
-Documentação AS-IS, TO-BE, análise de gargalos e construção de PDD.
-
-👉 **Acessar:** [Acessar Pasta — Mapeamento-de-Processos](https://github.com/Miguel322024/miguel-portfolio-/tree/bd19222f1ff28a0ce98bbaf1ec568cc020cb6497/Mapeamento-de-Processos)
-
-
- ## 🗺 **6. Projetos Full Stack – Node.js | Express | React
-
-Desenvolvimento de aplicações full stack publicadas no GitHub, focadas em integração com automações, APIs corporativas e visualização de dados operacionais.
-
-🔹 API REST – Node.js + Express  [Acessar Pasta — API REST – Node.js + Express ](https://github.com/Miguel322024/miguel-portfolio-/tree/d8ef7be60c4f3b7628e7d4e83c12ed7e2bdfd68f/Node-Express-API)
-
-Desenvolvimento de APIs RESTful utilizando Node.js e Express.
-
-Estruturação profissional de rotas, controllers e services.
-
-Padronização de respostas JSON e tratamento centralizado de erros.
-
-Autenticação via token e controle de sessões.
-
-Integração com sistemas externos, bancos de dados e serviços Python.
-
-APIs utilizadas por robôs RPA, aplicações web e apps mobile.
-
-
-🧰 Tecnologias Utilizadas (Full Stack)
-
-Node.js
-
-Express
-
-React
-
-APIs REST / JSON
-
-Integração com Python e RPA
-
-Git e versionamento
----
-
-# 🧰 **Tecnologias e Ferramentas**
-
-### 🔹 Linguagens & Automação
-- Python (Requests, Selenium, Playwright, BeautifulSoup)
-- Power Automate Desktop
-- Power Automate Cloud
-- APIs REST / JSON
-- Excel automatizado
-
-### 🔹 Especialidades Técnicas
-- Web Scraping profissional  
-- Automação de Portais Públicos e Privados  
-- Tratamento de sessões, tokens, cookies, viewstates  
-- Crawlers simulando comportamento humano  
-- Extração de boletos + PDF + base64  
-- Logs estruturados  
-- Tratamento de erros e exceções  
-
-### 🔹 Corporativo
-- Otimização de processos  
-- Documentação de RPA  
-- Fluxos, mapeamento AS-IS / TO-BE  
-- Suporte para ambientes corporativos complexos  
-
----
-
-# 📫 **Contato**
-Sinta-se à vontade para me chamar:
-
-**LinkedIn:** https://www.linkedin.com/in/miguel-silva-ba8b10195
-**E-mail:** miguelmarcelino1111@gmail.com  
-
-# 🚀 Obrigado por acessar!
-Esse portfólio está em constante atualização com novos projetos, automações e estudos.
+- LinkedIn: https://www.linkedin.com/in/miguel-silva-ba8b10195
+- E-mail: miguelmarcelino1111@gmail.com
