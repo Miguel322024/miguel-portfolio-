@@ -1,17 +1,30 @@
-# Miguel Marcelino | Desenvolvedor de Automação (RPA) Sênior
+# Miguel Marcelino | Especialista Sênior em RPA e Automação
 
-Python · Power Automate (Desktop e Cloud) · APIs REST/SOAP · Oracle · Node.js
+🌐 **Portfólio completo:** **https://miguel322024.github.io**
 
-Mais de 5 anos entregando automações corporativas em produção, com regras de negócio reais, logs confiáveis, relatórios por e-mail, documentação (PDD) e monitoramento.
+Python · Power Automate (Desktop e Cloud) · Power Apps · APIs REST/SOAP · Oracle · Node.js
 
-## Resultados (ambiente corporativo, 2026)
+6 anos entregando automações corporativas em produção, com regras de negócio reais, logs confiáveis, relatórios por e-mail, documentação (PDD) e monitoramento. Experiência internacional, trabalhando de forma remota em projetos para França, Portugal e Estados Unidos.
 
-- **14 robôs RPA em produção** na área de Relações Trabalhistas e áreas de apoio
-- **~557 h/mês liberadas (~6.700 h/ano)**, estimativa com base nos tempos manuais informados pela área
-- **~98% de redução** média no tempo dos processos automatizados
-- Execuções diárias, semanais e mensais, com log em Oracle e painel de monitoramento (Qlik)
+## Destaques
 
-## Portfólio
+- **150+ robôs entregues** em 6 anos, para RH, financeiro, bancos, benefícios, portais públicos e portais de fornecedores
+- **Carteira atual:** 14 robôs em produção só em Relações Trabalhistas, com **~557 h/mês liberadas (~6.700 h/ano)** e **~98% de redução** média no tempo dos processos
+- **17 robôs monitorados** em painel, com **99,3% de efetividade** nos últimos 7 dias
+
+## Projetos em destaque
+
+- **Aprovação automática de pedidos em portal de fornecedores:** Python + Playwright em contêiner na AWS ECS, deploy automatizado pelo GitHub e credenciais no AWS Secrets Manager. Aprova pedidos conforme as regras do PDD e deixa os fora da regra para análise manual. Cerca de 88 h/mês liberadas.
+- **App de troca de senha do ERP para a empresa toda:** autoatendimento com Power Apps, Entra ID (SSO e Graph), Power Automate, APIs e Oracle PL/SQL. Chamados que levavam em média 17,5 h viraram uma troca feita pelo próprio funcionário em minutos.
+
+## Monitoramento e sustentação
+
+- Painel de monitoramento criado por mim (Qlik), com execuções, atrasos, erros, pendências e efetividade de cada robô
+- Log de cada execução e de cada item processado no banco de dados
+- Relatório por e-mail ao final de cada execução, com erros técnicos e de negócio separados
+- Acompanhamento junto à área de negócio e sustentação contínua dos robôs em produção
+
+## Pastas deste repositório
 
 | Pasta | O que mostra |
 |---|---|
@@ -25,13 +38,14 @@ Mais de 5 anos entregando automações corporativas em produção, com regras de
 
 ## Tecnologias
 
-- **Linguagens e automação:** Python (Requests, Selenium, Playwright, BeautifulSoup), Power Automate Desktop e Cloud
-- **Integrações:** APIs REST/SOAP/JSON, Senior HCM, Microsoft Graph, SharePoint, Teams, ERP
-- **Dados:** Oracle (python-oracledb), SQL, Qlik
-- **Infra:** AWS (ECS), Git, GitHub, VMs Windows com execução agendada
-- **Processos:** mapeamento AS-IS/TO-BE, PDD, BPMN, Lean Six Sigma
+- **RPA e automação:** Python (Requests, Selenium, Playwright, BeautifulSoup), Power Automate Desktop e Cloud, Power Apps, Automation Anywhere A360, UiPath
+- **Integrações:** APIs REST/SOAP/JSON, sistemas de RH (HCM), ERP, Microsoft Graph, Entra ID, SharePoint, Teams, SAP Integration Suite, iPaaS
+- **Dados:** Oracle e PL/SQL (python-oracledb), SQL Server, SQL, Qlik
+- **Infra:** AWS (ECS, Secrets Manager), Azure, Docker, Git, GitHub, VMs Windows com execução agendada
+- **Processos:** mapeamento AS-IS/TO-BE, PDD, BPMN, Bizagi, Lean Six Sigma
 
 ## Contato
 
+- 🌐 Site: https://miguel322024.github.io
 - LinkedIn: https://www.linkedin.com/in/miguel-silva-ba8b10195
 - E-mail: miguelmarcelino1111@gmail.com
