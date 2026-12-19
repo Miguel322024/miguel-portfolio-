@@ -6,7 +6,7 @@ Mais de 5 anos entregando automações corporativas em produção, com regras de
 
 ## Resultados (ambiente corporativo, 2026)
 
-- **17 robôs RPA em produção** na área de Relações Trabalhistas e áreas de apoio
+- **14 robôs RPA em produção** na área de Relações Trabalhistas e áreas de apoio
 - **~557 h/mês liberadas (~6.700 h/ano)**, estimativa com base nos tempos manuais informados pela área
 - **~98% de redução** média no tempo dos processos automatizados
 - Execuções diárias, semanais e mensais, com log em Oracle e painel de monitoramento (Qlik)
