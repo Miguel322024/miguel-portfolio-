@@ -2,7 +2,7 @@
 
 Robôs em produção em uma empresa do varejo automotivo. Por confidencialidade, este repositório descreve as soluções e não contém código, credenciais nem dados da empresa.
 
-**17 robôs em produção · ~557 h/mês liberadas (estimadas) · ~98% de redução de tempo**
+**14 robôs em produção · ~557 h/mês liberadas (estimadas) · ~98% de redução de tempo**
 
 ## Padrão técnico dos robôs
 
